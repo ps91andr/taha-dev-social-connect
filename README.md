@@ -179,12 +179,18 @@
 ---
 
 ## 🚀 About Me
+
 - 🔭 Currently working on: **Full‑Stack Projects**
 - 🌱 Learning: **AI, Cloud, DevOps**
 - 💬 Ask me about: **Web Development, APIs, UI/UX**
 - 🎯 Goal: Build tools that help developers and users
 - ⚡ Fun fact: I enjoy turning ideas into real products
 
+---
+
+## ⭐ Support
+
+If you like my work, consider giving a ⭐ to my repositories!
 
 
 🌟 - New Project
@@ -201,8 +207,4 @@
 
 
 
----
 
-## ⭐ Support
-
-If you like my work, consider giving a ⭐ to my repositories!
